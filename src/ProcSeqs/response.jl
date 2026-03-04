@@ -22,6 +22,11 @@ function freqz_power( sys, n::Integer, fs = 2*(n-1) )
         return r
 end
 
+function freqz_power_faxis( n::Integer, fs = 2*(n-1) )
+        return range( 0, fs/2 ; length=n )
+end
+
+
 # ProcSeqs.freqz2( tf2, 0:512, 1024 )
 # ( sum(ans[2:end] ) * 2 + ans[1] ) / 1024
 # compare with
